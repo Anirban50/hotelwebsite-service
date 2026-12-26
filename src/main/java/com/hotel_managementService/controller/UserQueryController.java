@@ -1,5 +1,6 @@
 package com.hotel_managementService.controller;
 
+import java.time.LocalDate;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -22,12 +23,14 @@ public class UserQueryController {
 	@PostMapping("/userquery")
     public ResponseEntity<Map<String, String>> saveUserQuery(
             @RequestBody UserQuery userQuery) {
+		
+		LocalDate now = LocalDate.now();
 
         Map<String, String> response = new HashMap<>();
 
         try {
             userQuery.setStatus("Open");
-
+            userQuery.setCreatedAt(now);
             userQueryRepository.save(userQuery);
 
             response.put("status", "success");

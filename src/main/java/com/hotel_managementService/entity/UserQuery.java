@@ -1,6 +1,6 @@
 package com.hotel_managementService.entity;
 
-import java.time.LocalDateTime;
+import java.time.LocalDate;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -29,8 +29,8 @@ public class UserQuery {
     @Column(name = "message", columnDefinition = "LONGTEXT")
     private String message;
 
-    @Column(name = "created_at", insertable = false, updatable = false)
-    private LocalDateTime createdAt;
+    @Column(name = "created_at", nullable = false, updatable = true)
+    private LocalDate createdAt;
 
     @Column(name = "status", length = 10)
     private String status;

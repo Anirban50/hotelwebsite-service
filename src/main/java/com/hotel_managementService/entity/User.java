@@ -23,7 +23,6 @@ public class User {
     @Column(name = "email_id")
     @JsonProperty("email_id")
     private String email_id;
-
     private String password;
 
     
