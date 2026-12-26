@@ -1,0 +1,12 @@
+.git
+.github
+.classpath
+.factorypath
+.project
+.settings
+.idea
+.vscode
+target
+.env
+.env.*
+!.env.example
